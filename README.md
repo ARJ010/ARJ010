@@ -1,130 +1,163 @@
 ![ARJ010 Header](banner.png)
 
-<hr/>
-<!--![ARJ010 About](about.gif)-->
-
 # Hi, I'm Abhinav Raj 👋
 
-Junior Research Fellow (JRF) at **IIIT Kottayam**, working with the **CLC Lab (Culture, Language, Life and Computing)** on a **DST-SHRI** funded research project focused on AI-based computational approaches for interpreting and analyzing **Kathakali Mudras**.
+**Junior Research Fellow (JRF)** at **Indian Institute of Information Technology Kottayam (IIIT Kottayam)**, working with the **Culture, Language, Life and Computing (CLC Lab)** on a **DST Science and Heritage Research Initiative (DST-SHRI)** funded research project.
 
-I enjoy building intelligent systems that combine research with practical software development.
-<hr/>
+My current research focuses on applying **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** to the computational interpretation and analysis of **Kathakali Mudras**, bridging AI with India's cultural heritage.
 
-## 🔥 Streak Stats
+I enjoy designing intelligent systems, building practical AI applications, contributing to open-source projects, and continuously exploring emerging technologies.
 
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ARJ010&theme=algolia" alt="ARJ010" /></p>
+---
 
-## 💻 Tech Stack:
+## 🔬 Research Interests
 
-<h3>Programming Languages</h3>
-<p>
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">  
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-  <img src="https://img.shields.io/badge/SQL-4479A1.svg?style=for-the-badge&logo=sql&logoColor=white">
-</p>
+- 🤖 Artificial Intelligence
+- 👁️ Computer Vision
+- 🧠 Deep Learning
+- 📊 Machine Learning
+- ✋ Gesture Recognition
+- 🏛️ AI for Cultural Heritage
+- 💻 Intelligent Software Systems
 
-<h3>Frameworks and Libraries</h3>
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white">
-  <img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white">
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white">
-  <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white">
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white">
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black">
-</p>
+---
 
-<h3>Databases and Tools</h3>
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white">
-</p>
+## 🚀 Featured Projects
 
-<h3>Development Tools</h3>
-<p>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00.svg?style=for-the-badge&logo=google-colab&logoColor=white">
-  <img src="https://img.shields.io/badge/VS Code-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white">
-</p>
+- 🎭 AI-based Kathakali Mudra Recognition *(Ongoing @ IIIT Kottayam)*
+- 💪 FrugalMyo – sEMG Gesture Recognition
+- 🌱 Germination Calculator
+- 📊 ANOVA Calculator
+- 🌐 Personal Portfolio
 
-<h3>Version Control</h3>
-<p>
-  <img src="https://img.shields.io/badge/Git-F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white">
-</p>
+---
 
-<h3>Documentation</h3>
+## 💻 Tech Stack
+
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white">
-  <img src="https://img.shields.io/badge/Overleaf-47A141.svg?style=for-the-badge&logo=overleaf&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
 </p>
 
-<h3>Graphic Design</h3>
+---
+
+### AI / Machine Learning
+
 <p>
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white">
-  <img src="https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy"/>
+<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=black"/>
 </p>
 
+---
 
-## 📊 Github Stats (Expand to View)
+### Web Development
 
-<details> 
-  <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/ARJ010"><img align="center" src="https://github-readme-stats.vercel.app/api?username=ARJ010&show_icons=true&locale=en&theme=algolia" alt="ARJ010" height="192px"/></a>
-	</p>
-	<p  align="center">
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ARJ010&show_icons=true&locale=en&layout=compact&theme=algolia" alt="ARJ010" height="192px"/>
-	</p>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-  </p>
+<p>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite"/>
+</p>
+
+---
+
+### Databases
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite"/>
+</p>
+
+---
+
+### Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode"/>
+<img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex"/>
+<img src="https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf"/>
+</p>
+
+---
+
+## 📈 GitHub Statistics
+
+<details>
+<summary><b>🔥 Contribution Streak</b></summary>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ARJ010&theme=algolia"/>
+</p>
+
 </details>
 
 <details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
-  <br/>
-	<a href="https://github.com/ARJ010"><img alt="Abhinav's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ARJ010&custom_title=Abhinav%20Raj's%20Contribution%20Graph&theme=react-dark" /></a>
-  <br/>
+
+<summary><b>📊 GitHub Statistics</b></summary>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ARJ010&show_icons=true&theme=algolia"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARJ010&layout=compact&theme=algolia"/>
+
+</p>
 
 </details>
 
-<br/>
+<details>
 
-
-## 🙋‍♂️ Let's Connect
+<summary><b>⚡ Contribution Graph</b></summary>
 
 <p align="center">
-  <a href="#"><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a>
-	<a href="mailto:abhinavmuzhakom@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Gmail"/></a>
-  	<a href="https://github.com/ARJ010"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-  	<a href="https://linkedin.com/in/arj010"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-	<a href="https://instagram.com/_sky_lvr_"><img src="https://img.icons8.com/bubbles/50/000000/instagram.png" alt="Instagram"/></a>
-	
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ARJ010&theme=react-dark"/>
+
 </p>
 
- ![Snake animation](https://github.com/eagrundy/eagrundy/blob/output/github-contribution-grid-snake.svg)
+</details>
 
+---
 
+## 🤝 Let's Connect
 
-<!--img align="right" alt="Coding" width="450" src="https://camo.githubusercontent.com/6607041227d81f650340ff070cc2843518acad359b57e5bb054a9fb7127aa041/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f323634363432332f73637265656e73686f74732f353530373139362f636f6d70757465722e676966" data-canonical-src="https://cdn.dribbble.com/users/2646423/screenshots/5507196/computer.gif" style="max-width:100%;"/>
-
-<h1 align="center">Hi, I'm Abhinav Raj <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p align="center">
- <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Data%20Science%20|%20AI%20|%20ML%20Enthusiast;Graphic%20Designer;Always%20learning%20new%20things&center=true&width=500&height=50&font=georgia"></a>
+
+<a href="https://arj010-portfolio.vercel.app">
+<img src="https://img.icons8.com/bubbles/50/000000/web.png"/>
+</a>
+
+<a href="mailto:abhinavmuzhakom@gmail.com">
+<img src="https://img.icons8.com/bubbles/50/000000/gmail.png"/>
+</a>
+
+<a href="https://github.com/ARJ010">
+<img src="https://img.icons8.com/bubbles/50/000000/github.png"/>
+</a>
+
+<a href="https://linkedin.com/in/arj010">
+<img src="https://img.icons8.com/bubbles/50/000000/linkedin.png"/>
+</a>
+
 </p>
- <img align="right" alt="coding" width= "400" src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" >
 
+---
 
-<h4 align="center">I am currently pursuing an Integrated M.Sc. in Computer Science with a specialization in Artificial Intelligence and Machine Learning at <a href="https://nasc.ac.in/">NASC</a>. I love coding, designing, and exploring new technologies.
-	I am an enthusiastic learner and enjoy taking on new challenges to grow my skills. I'm passionate about problem-solving and creating innovative solutions. Open to collaboration and new opportunities!</h4>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=ARJ010&label=Abhinav's%20Profile%20Views%20&color=dc143c&style=plastic" alt="ARJ010" /> </p>
-<br>  -->
+![Snake animation](https://github.com/eagrundy/eagrundy/blob/output/github-contribution-grid-snake.svg)
