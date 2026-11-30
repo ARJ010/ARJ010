@@ -124,19 +124,7 @@ I enjoy designing intelligent systems, building practical AI applications, contr
 
 <details>
 
-<summary><b>⚡ Contribution Graph</b></summary>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ARJ010&theme=react-dark"/>
-
-</p>
-
-</details>
-
 ---
-
-## 🤝 Let's Connect
 
 <p align="center">
 
