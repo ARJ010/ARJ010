@@ -122,8 +122,6 @@ I enjoy designing intelligent systems, building practical AI applications, contr
 
 </details>
 
-<details>
-
 ---
 
 <p align="center">
