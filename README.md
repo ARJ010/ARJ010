@@ -1,8 +1,7 @@
 ![ARJ010 Header](banner.png)
 
 <hr/>
-
-![ARJ010 About](about.gif)
+<!--![ARJ010 About](about.gif)-->
 # Hi, I'm Abhinav Raj 👋
 
 Junior Research Fellow (JRF) at **IIIT Kottayam**, working with the **CLC Lab (Culture, Language, Life and Computing)** on a **DST-SHRI** funded research project focused on AI-based computational approaches for interpreting and analyzing **Kathakali Mudras**.
